@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">deminearchiver&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 90, Total Commits  (last year) : 1052, Total PRs: 25, Total Issues: 171, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 90, Total Commits  (last year) : 1050, Total PRs: 25, Total Issues: 171, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.64810025344967;
+        stroke-dashoffset: 90.66070327015714;
       }
     }
   
